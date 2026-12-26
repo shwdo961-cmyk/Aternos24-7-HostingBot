@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "NPCBOT",
   "bot-account": {
     "username": "imgonnacream",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "100ylsmp.aternos.me",
+    "port": 31944,
     "version": "",
     "try-creative": false
   },
